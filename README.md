@@ -140,10 +140,10 @@ app:
 ### Docker Build
 
 ```bash
-./mvnw spring-boot:build-image
+docker build --build-context common=../common -t engagement-service .
 ```
 
-Or using the project Makefile from `backend/`:
+Or using the project Makefile from the EduPulse repository root:
 
 ```bash
 make docker-build-engagement-service

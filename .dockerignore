@@ -1,0 +1,6 @@
+.git
+.idea
+.mvn
+target
+.env*
+*.md
